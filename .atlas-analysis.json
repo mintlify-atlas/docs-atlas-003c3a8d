@@ -1,0 +1,110 @@
+{
+  "projectType": "saas",
+  "projectName": "soundcn",
+  "projectDescription": "700+ curated UI sound effects for modern web apps, installable with a single command",
+  "theme": "palm",
+  "primaryColor": "#8B5CF6",
+  "lightColor": "#A78BFA",
+  "darkColor": "#6D28D9",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/how-it-works",
+              "concepts/sound-assets",
+              "concepts/collections"
+            ]
+          },
+          {
+            "group": "Usage Guide",
+            "pages": [
+              "guide/browsing-sounds",
+              "guide/installing-sounds",
+              "guide/playing-sounds",
+              "guide/advanced-playback"
+            ]
+          },
+          {
+            "group": "Integration",
+            "pages": [
+              "integration/react",
+              "integration/vanilla-js",
+              "integration/frameworks"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Hooks",
+            "pages": [
+              "api/use-sound"
+            ]
+          },
+          {
+            "group": "Sound Engine",
+            "pages": [
+              "api/sound-engine",
+              "api/play-sound"
+            ]
+          },
+          {
+            "group": "Types",
+            "pages": [
+              "api/sound-asset",
+              "api/sound-options"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Additional Info",
+            "pages": [
+              "resources/sound-categories",
+              "resources/licensing",
+              "resources/contributing",
+              "resources/faq"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "700+ curated UI sound effects ready to use",
+    "One-command installation via shadcn CLI",
+    "Self-contained TypeScript modules with inline base64 audio",
+    "Zero-dependency React hook for Web Audio API playback",
+    "Framework-agnostic sound engine",
+    "Organized by categories: UI, Feedback, Impact, Game, and more",
+    "Browse and preview sounds at soundcn.xyz",
+    "CC0 licensed sounds (primarily from Kenney)"
+  ],
+  "publicApiSurface": [
+    "useSound(sound, options) - React hook for playing sound effects",
+    "playSound(dataUri, options) - Framework-agnostic sound playback",
+    "getAudioContext() - Get shared AudioContext instance",
+    "decodeAudioData(dataUri) - Decode base64 audio data",
+    "SoundAsset interface - TypeScript type for sound assets",
+    "UseSoundOptions interface - Configuration options for useSound hook",
+    "PlaySoundOptions interface - Configuration options for playSound function",
+    "700+ individual sound modules (e.g., clickSoftSound, notificationSound)"
+  ]
+}
